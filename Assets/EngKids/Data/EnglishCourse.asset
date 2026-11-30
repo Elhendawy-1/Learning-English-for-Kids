@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89bcde1632c4a534189cbfb298b4f165, type: 3}
+  m_Name: EnglishCourse
+  m_EditorClassIdentifier: Assembly-CSharp::EngKidsCourse
+  Letters:
+  - Label: A
+    Audio: {fileID: 8300000, guid: 1e82208a35912a84fb6234a0589beb2d, type: 3}
+  - Label: B
+    Audio: {fileID: 8300000, guid: cacacfd64b6660c4d80badd94b595adf, type: 3}
+  - Label: C
+    Audio: {fileID: 8300000, guid: ecc162c767e22f147afdf36afe62b0da, type: 3}
+  - Label: D
+    Audio: {fileID: 8300000, guid: 649e206d8ae2a3e4da0e6648f72d2e52, type: 3}
+  - Label: E
+    Audio: {fileID: 8300000, guid: 61b2e9cb9cf320e42b7e98b2ba8fd50f, type: 3}
+  - Label: F
+    Audio: {fileID: 8300000, guid: 459e4f386a241884487a93d79dc9342b, type: 3}
+  - Label: G
+    Audio: {fileID: 8300000, guid: 347282e5d8201b045b435c2ef05e9b0b, type: 3}
+  - Label: H
+    Audio: {fileID: 8300000, guid: 813eaaa13c65ade4ba986ff5d234cc10, type: 3}
+  - Label: I
+    Audio: {fileID: 8300000, guid: e5c970397a04a7e418e46384e276d801, type: 3}
+  - Label: J
+    Audio: {fileID: 8300000, guid: 5006574831fd1a040b4938303180cefb, type: 3}
+  - Label: K
+    Audio: {fileID: 8300000, guid: c8b5b3d153aa47c4a8f62866182dfb7b, type: 3}
+  - Label: L
+    Audio: {fileID: 8300000, guid: bdb6f644ef4772f489b111cd96299874, type: 3}
+  - Label: M
+    Audio: {fileID: 8300000, guid: de61d970eaca28d42b973f6c5b0ea108, type: 3}
+  - Label: N
+    Audio: {fileID: 8300000, guid: 866c6d84ec4e612458aed6d1a2e12520, type: 3}
+  - Label: O
+    Audio: {fileID: 8300000, guid: 856ade4d118fe2f42aa24d9b316c7f04, type: 3}
+  - Label: P
+    Audio: {fileID: 8300000, guid: d13db53e327bdde4fac0c90bdca3f587, type: 3}
+  - Label: Q
+    Audio: {fileID: 8300000, guid: d446ad557fe09bd459f42ffc8492baac, type: 3}
+  - Label: R
+    Audio: {fileID: 8300000, guid: f944800ce78a09945b2c9107de6f645a, type: 3}
+  - Label: S
+    Audio: {fileID: 8300000, guid: 0c731234ac81b4046889efdeffda4521, type: 3}
+  - Label: T
+    Audio: {fileID: 8300000, guid: a591e6e0ab4c21049bcf21847c231c30, type: 3}
+  - Label: U
+    Audio: {fileID: 8300000, guid: a251c163a6a5d564ca00dcde771850d6, type: 3}
+  - Label: V
+    Audio: {fileID: 8300000, guid: 2467af6f14e72464795846aac8c75515, type: 3}
+  - Label: W
+    Audio: {fileID: 8300000, guid: a1de4121046a3f04da5f841607e5d26f, type: 3}
+  - Label: X
+    Audio: {fileID: 8300000, guid: 745a3a18a4d361c4d9275886d2a592cc, type: 3}
+  - Label: Y
+    Audio: {fileID: 8300000, guid: d065f14b1926cf34fb0c3b4d368ea757, type: 3}
+  - Label: Z
+    Audio: {fileID: 8300000, guid: 1025a16acf802e54ca005a8ae5df479a, type: 3}
+  Words:
+  - Label: apple
+    Clue: A crunchy fruit
+    Audio: {fileID: 8300000, guid: 3d1202a4cd6402f4ba0dc829fef9a9a2, type: 3}
+  - Label: bat
+    Clue: A flying animal that sleeps upside down
+    Audio: {fileID: 8300000, guid: dac805d477314b74cbc47cb7d555c02e, type: 3}
+  - Label: broom
+    Clue: You sweep with it
+    Audio: {fileID: 8300000, guid: 1863e29fb662edc409383bd8261fb5e7, type: 3}
+  - Label: candle
+    Clue: It burns to give light
+    Audio: {fileID: 8300000, guid: ab37c4f64753d47499f14f4901ae6683, type: 3}
+  - Label: candy
+    Clue: A sweet treat
+    Audio: {fileID: 8300000, guid: 66244a8e1a15fd345ae8eeae382957ce, type: 3}
+  - Label: castle
+    Clue: A royal home with towers
+    Audio: {fileID: 8300000, guid: a1d8108d81d67e745833555829295238, type: 3}
+  - Label: cat
+    Clue: A pet that meows
+    Audio: {fileID: 8300000, guid: 55e084a7c077be4478583c6e9c11cb5c, type: 3}
+  - Label: frog
+    Clue: A small animal that hops and croaks
+    Audio: {fileID: 8300000, guid: a0fc48b033abeba44a5daff45b18ec79, type: 3}
+  - Label: ghost
+    Clue: A spooky spirit
+    Audio: {fileID: 8300000, guid: 9f8323ac501addc4593cff826e7bf430, type: 3}
+  - Label: hat
+    Clue: You wear it on your head
+    Audio: {fileID: 8300000, guid: 2e7d50f2587bc724690128efeb3e35b5, type: 3}
+  - Label: leaf
+    Clue: It grows on a branch
+    Audio: {fileID: 8300000, guid: d8e0b6547c7a6224199aa1799958cd32, type: 3}
+  - Label: moon
+    Clue: It shines in the night sky
+    Audio: {fileID: 8300000, guid: 90af67f64bdfce64692021eebc40184f, type: 3}
+  - Label: mushroom
+    Clue: A fungus with a cap
+    Audio: {fileID: 8300000, guid: eaab385fd36b9d245bb20b72a7cf7660, type: 3}
+  - Label: owl
+    Clue: A bird that hoots
+    Audio: {fileID: 8300000, guid: d97c757c27d0936438a59b2df93a34e1, type: 3}
+  - Label: pumpkin
+    Clue: An orange squash
+    Audio: {fileID: 8300000, guid: acf892eb98d541447a12af0461a80797, type: 3}
+  - Label: spider
+    Clue: It has eight legs and spins a web
+    Audio: {fileID: 8300000, guid: b0e286350022df045a98e9bfc5d3ecea, type: 3}
+  - Label: star
+    Clue: A bright point in the night sky
+    Audio: {fileID: 8300000, guid: e350996b5038e6744b5daccbf0143787, type: 3}
+  - Label: tree
+    Clue: A plant with a trunk
+    Audio: {fileID: 8300000, guid: 2c8b0208ab760884daccd13a73ab0a1c, type: 3}
+  - Label: witch
+    Clue: A person who casts spells
+    Audio: {fileID: 8300000, guid: 2e81984531afdef4aa6177791985cf21, type: 3}
+  - Label: wolf
+    Clue: A wild animal that howls
+    Audio: {fileID: 8300000, guid: 2c58cf2b6e985bf48a078780e1d60b8a, type: 3}
+  CorrectSound: {fileID: 8300000, guid: 37f2ae61eb595164f8cc5176a934eb3d, type: 3}
+  RetrySound: {fileID: 8300000, guid: b2936b11609d7554780f0b0687e18808, type: 3}
